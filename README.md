@@ -5,7 +5,7 @@
 RAGsense is a RAG powered AI search engine that allows you to ask questions about the content of any web page you are currently visiting. It combines a Chrome Extension with a  Python backend powered by Retrieval-Augmented Generation (RAG).
 Built with 100 % open-source stack: **LangChain**, **RAG**, **Hugging-Face** embeddings + small LLM, **FAISS** vector store, and a tiny **Manifest-V3 Chrome extension*
 
-## 🚀 Features
+## Features
 
 -   **Local Intelligence**: Uses `google/flan-t5-small` and `sentence-transformers` running entirely on your CPU. No data leaves your machine (unless you deploy the backend).
 -   **Instant Answers**: Ask questions about the current tab's content and get immediate, context-aware answers.
@@ -13,12 +13,12 @@ Built with 100 % open-source stack: **LangChain**, **RAG**, **Hugging-Face** emb
 -   **Chrome Extension**: Seamless integration with your browsing experience.
 
 
-## 📋 Prerequisites
+## Prerequisites
 
 -   Python 3.10 or higher
 -   Google Chrome (or Chromium-based browser)
 
-## 📦 Installation
+## Installation
 
 ### 1. Backend Setup
 
@@ -73,7 +73,7 @@ The extension allows you to interact with the backend from your browser.
     -   Click **Load unpacked**.
     -   Select the `chrome-extension` folder from this project.
 
-## 💡 Usage
+## Usage
 
 1.  Ensure the backend server is running (`python backend/main.py`).
 2.  Open any web page in Chrome (e.g., a news article or documentation).
@@ -82,7 +82,7 @@ The extension allows you to interact with the backend from your browser.
 5.  Click **Ask**.
 6.  The AI will read the page content and provide an answer based on the text.
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 RAGsense/
@@ -98,7 +98,7 @@ RAGsense/
     └── icons/            # Extension icons
 ```
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
